@@ -12,3 +12,6 @@ a { color: #ffb23e; }
 .home li b { display: block; font-size: 20px; color: #ffb23e; }
 .phone { display: flex; flex-direction: column; align-items: center; gap: 12px; height: 100vh; padding: 14px; }
 .phone iframe { width: 390px; max-width: 100%; flex: 1; min-height: 0; max-height: 844px; border: 8px solid #3a3363; border-radius: 36px; background: #151229; }
+.home h2 { font-size: 20px; margin: 28px 0 8px; }
+.home ol { color: #b9b2d9; margin: 0 0 28px; padding-inline-start: 24px; }
+.home small { display: block; margin-top: 6px; color: #b9b2d9; font-size: 14px; }
